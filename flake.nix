@@ -22,6 +22,9 @@
             erlang
             rebar3
             hex
+            sqlite
+            bruno
+            sqlite-web
           ];
         };
       }

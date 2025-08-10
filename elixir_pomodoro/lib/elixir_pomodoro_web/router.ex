@@ -7,6 +7,10 @@ defmodule ElixirPomodoroWeb.Router do
 
   scope "/api", ElixirPomodoroWeb do
     pipe_through :api
+
+    get "/sessions", SessionController, :index
+    get "/start", SessionController, :start
+    get "/stop/:id", SessionController, :stop
   end
 
   # Enable LiveDashboard and Swoosh mailbox preview in development
